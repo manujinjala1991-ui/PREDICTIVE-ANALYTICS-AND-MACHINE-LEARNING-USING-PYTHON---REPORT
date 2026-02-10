@@ -1,1 +1,1 @@
-# AUthor - Manubhai Jinjala
+# Author - Manubhai Jinjala
